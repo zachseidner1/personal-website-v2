@@ -9,6 +9,7 @@ import { writingsList } from "./data/writingsList";
 import { titleCaseToDashCase } from "./functions/titleCaseToDashCase";
 import About from "./pages/About";
 import NotFound from "./pages/NotFound";
+import ProbabilityTool from "./pages/ProbabilityTool";
 import ProjectsPage from "./pages/ProjectsPage";
 import Writing from "./pages/Writing";
 import WritingsPage from "./pages/WritingsPage";
@@ -28,6 +29,7 @@ const router = createBrowserRouter([
       { path: "about", element: <About /> },
       { index: true, element: <Navigate to="/about" /> },
       { path: "professional", element: <ProjectsPage /> },
+      { path: "tools/probability", element: <ProbabilityTool /> },
       {
         path: "writings",
         element: <Outlet />,
